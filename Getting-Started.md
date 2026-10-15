@@ -25,6 +25,6 @@ just dev
 
 Open the development UI at <http://localhost:5173>. Vite sends `/api` requests to FastAPI at port 8000. The built application is served at <http://localhost:8000>. The API schema is at <http://localhost:8000/docs>.
 
-By default, the app uses SQLite at `./llm_eval.db`, Ollama at `http://localhost:11434`, and model `gemma4:e4b`. Set `DATABASE_URL`, `OLLAMA_BASE_URL`, or `OLLAMA_MODEL` in `.env` to override these values.
+By default, the app uses SQLite at `./llm_eval.db`. Set `DATABASE_URL` in `.env` to override it. Ollama and other providers are configured in the web interface under **Models**; a new Ollama connection defaults to `http://localhost:11434`.
 
 For container setup and persistent storage, see [Deployment and Security](Deployment-and-Security). To configure providers, see [Configure Models](Configure-Models).

@@ -16,6 +16,6 @@ Set `LLM_EVAL_MASTER_KEY` in `.env`, then start the app from the repository root
 docker compose up --build
 ```
 
-Compose applies pending migrations before starting FastAPI and stores SQLite data in the named `app-data` volume, which survives container replacement. It defaults `OLLAMA_BASE_URL` to `http://host.docker.internal:11434` to reach Ollama on the host. Override that environment variable when needed.
+Compose applies pending migrations before starting FastAPI and stores SQLite data in the named `app-data` volume, which survives container replacement. To reach Ollama running on the host, set the Ollama connection's base URL to `http://host.docker.internal:11434` under **Models**.
 
 Open <http://localhost:8000>. Stop containers without deleting data with `docker compose down`; deleting the named volume removes the stored database.
